@@ -1,0 +1,6 @@
+let a = prompt("1 ci ededi daxil edin:")
+let b = prompt("2 ci ededi daxil edin:")
+console.log(a * b)
+console.log(a / b)
+console.log(a + b)
+console.log(a - b)
